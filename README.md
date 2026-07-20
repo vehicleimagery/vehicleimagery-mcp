@@ -22,6 +22,17 @@ The assistant walks the catalog, resolves a signed image URL and can embed it di
 - Node.js 18 or newer
 - A Vehicle Imagery API key
 
+## Install
+
+[![Add to Cursor](https://img.shields.io/badge/Add%20to-Cursor-000000?style=for-the-badge)](https://cursor.com/en/install-mcp?name=vehicleimagery&config=eyJjb21tYW5kIjoibnB4IiwiYXJncyI6WyIteSIsInZlaGljbGVpbWFnZXJ5LW1jcCJdLCJlbnYiOnsiVklfQVBJX0tFWSI6IllPVVJfQVBJX0tFWSJ9fQ%3D%3D)
+[![Add to VS Code](https://img.shields.io/badge/Add%20to-VS%20Code-0098FF?style=for-the-badge)](https://insiders.vscode.dev/redirect/mcp/install?name=vehicleimagery&inputs=%5B%7B%22id%22%3A%22vi_api_key%22%2C%22type%22%3A%22promptString%22%2C%22description%22%3A%22Vehicle+Imagery+API+key%22%2C%22password%22%3Atrue%7D%5D&config=%7B%22command%22%3A%22npx%22%2C%22args%22%3A%5B%22-y%22%2C%22vehicleimagery-mcp%22%5D%2C%22env%22%3A%7B%22VI_API_KEY%22%3A%22%24%7Binput%3Avi_api_key%7D%22%7D%7D)
+[![Add to Claude Code](https://img.shields.io/badge/Add%20to-Claude%20Code-D97757?style=for-the-badge)](#claude-code)
+[![Add to Claude Desktop](https://img.shields.io/badge/Add%20to-Claude%20Desktop-D97757?style=for-the-badge)](#claude-desktop)
+[![Add to Codex](https://img.shields.io/badge/Add%20to-Codex-10A37F?style=for-the-badge)](#openai-codex)
+[![Add to Antigravity](https://img.shields.io/badge/Add%20to-Antigravity-4285F4?style=for-the-badge)](#google-antigravity)
+
+The Cursor and VS Code buttons install directly. The other buttons jump to the matching setup section below. Replace `YOUR_API_KEY` with your key after installing.
+
 ## Setup
 
 ### Claude Desktop
@@ -47,6 +58,83 @@ Add this to your `claude_desktop_config.json`:
 ```bash
 claude mcp add vehicleimagery --env VI_API_KEY=your_api_key -- npx -y vehicleimagery-mcp
 ```
+
+### Cursor
+
+Use the install button above, or add this to `.cursor/mcp.json` in your project (or `~/.cursor/mcp.json` globally):
+
+```json
+{
+  "mcpServers": {
+    "vehicleimagery": {
+      "command": "npx",
+      "args": ["-y", "vehicleimagery-mcp"],
+      "env": {
+        "VI_API_KEY": "your_api_key"
+      }
+    }
+  }
+}
+```
+
+### VS Code
+
+Use the install button above, or add this to `.vscode/mcp.json` in your workspace:
+
+```json
+{
+  "servers": {
+    "vehicleimagery": {
+      "command": "npx",
+      "args": ["-y", "vehicleimagery-mcp"],
+      "env": {
+        "VI_API_KEY": "your_api_key"
+      }
+    }
+  }
+}
+```
+
+### OpenAI Codex
+
+```bash
+codex mcp add vehicleimagery --env VI_API_KEY=your_api_key -- npx -y vehicleimagery-mcp
+```
+
+Or add this to `~/.codex/config.toml`:
+
+```toml
+[mcp_servers.vehicleimagery]
+command = "npx"
+args = ["-y", "vehicleimagery-mcp"]
+env = { "VI_API_KEY" = "your_api_key" }
+```
+
+### Google Antigravity
+
+Open the MCP server settings in the agent panel, choose to edit the raw config and add:
+
+```json
+{
+  "mcpServers": {
+    "vehicleimagery": {
+      "command": "npx",
+      "args": ["-y", "vehicleimagery-mcp"],
+      "env": {
+        "VI_API_KEY": "your_api_key"
+      }
+    }
+  }
+}
+```
+
+### Windsurf
+
+Add the same `mcpServers` block as above to `~/.codeium/windsurf/mcp_config.json`.
+
+### Gemini CLI
+
+Add the same `mcpServers` block as above to `~/.gemini/settings.json`.
 
 ### Any other MCP client
 
