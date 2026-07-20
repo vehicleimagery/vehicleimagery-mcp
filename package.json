@@ -1,0 +1,77 @@
+{
+  "name": "vehicleimagery-mcp",
+  "version": "1.0.0",
+  "description": "Model Context Protocol server for the Vehicle Imagery API. Lets AI assistants browse the vehicle catalog and resolve studio quality car images as signed CDN URLs.",
+  "keywords": [
+    "mcp",
+    "modelcontextprotocol",
+    "model-context-protocol",
+    "vehicle",
+    "car",
+    "automotive",
+    "images",
+    "ai",
+    "claude",
+    "vehicleimagery"
+  ],
+  "license": "MIT",
+  "author": "Vehicle Imagery",
+  "homepage": "https://github.com/vehicleimagery/vehicleimagery-mcp#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vehicleimagery/vehicleimagery-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/vehicleimagery/vehicleimagery-mcp/issues"
+  },
+  "type": "module",
+  "bin": {
+    "vehicleimagery-mcp": "dist/cli.js"
+  },
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      },
+      "require": {
+        "types": "./dist/index.d.cts",
+        "default": "./dist/index.cjs"
+      }
+    },
+    "./package.json": "./package.json"
+  },
+  "sideEffects": false,
+  "files": [
+    "dist",
+    "src",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "clean": "rimraf dist",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "prepublishOnly": "npm run clean && npm run build"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "vehicleimagery": "^1.0.0",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "rimraf": "^5.0.0",
+    "tsup": "^8.0.0",
+    "typescript": "^5.5.0",
+    "vitest": "^2.0.0"
+  }
+}
