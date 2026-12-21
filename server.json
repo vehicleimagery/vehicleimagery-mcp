@@ -1,0 +1,31 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.vehicleimagery/vehicleimagery-mcp",
+  "title": "Vehicle Imagery",
+  "description": "Browse a vehicle catalog and get studio-quality car images by make, model, year, trim and color.",
+  "websiteUrl": "https://vehicleimagery.com/",
+  "repository": {
+    "url": "https://github.com/vehicleimagery/vehicleimagery-mcp",
+    "source": "github"
+  },
+  "version": "1.0.1",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "vehicleimagery-mcp",
+      "version": "1.0.1",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "VI_API_KEY",
+          "description": "Your Vehicle Imagery API key",
+          "isRequired": true,
+          "isSecret": true,
+          "format": "string"
+        }
+      ]
+    }
+  ]
+}

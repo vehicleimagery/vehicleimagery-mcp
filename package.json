@@ -1,6 +1,7 @@
 {
   "name": "vehicleimagery-mcp",
-  "version": "1.0.0",
+  "version": "1.0.1",
+  "mcpName": "io.github.vehicleimagery/vehicleimagery-mcp",
   "description": "Model Context Protocol server for the Vehicle Imagery API. Lets AI assistants browse the vehicle catalog and resolve studio quality car images as signed CDN URLs.",
   "keywords": [
     "mcp",
@@ -12,11 +13,14 @@
     "images",
     "ai",
     "claude",
-    "vehicleimagery"
+    "vehicleimagery",
+    "car-images",
+    "car-image-api",
+    "mcp-server"
   ],
   "license": "MIT",
   "author": "Vehicle Imagery",
-  "homepage": "https://github.com/vehicleimagery/vehicleimagery-mcp#readme",
+  "homepage": "https://vehicleimagery.com/",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/vehicleimagery/vehicleimagery-mcp.git"

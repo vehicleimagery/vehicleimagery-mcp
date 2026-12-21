@@ -175,7 +175,7 @@ export function createServer(vi: VehicleImagery): McpServer {
           .string()
           .optional()
           .describe("Paint color by name as returned by get_vehicle_config, for example Alpine White"),
-        shadow: z.boolean().optional().describe("Render a studio ground shadow"),
+        shadow: z.boolean().optional().describe("Add a studio ground shadow"),
         transparency: z.boolean().optional().describe("Transparent cut out background"),
         ground: z.boolean().optional().describe("Sit the car on the ground, needs a transparent variant"),
         mirroring: z

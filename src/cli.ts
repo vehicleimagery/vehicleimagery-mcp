@@ -54,5 +54,11 @@ const vi = new VehicleImagery(baseUrl ? { apiKey, baseUrl } : { apiKey });
 const server = createServer(vi);
 const transport = new StdioServerTransport();
 
-await server.connect(transport);
-console.error(`vehicleimagery-mcp ${VERSION} running on stdio`);
+// No top-level await here: the CommonJS build does not support it.
+server
+  .connect(transport)
+  .then(() => console.error(`vehicleimagery-mcp ${VERSION} running on stdio`))
+  .catch((err: unknown) => {
+    console.error("vehicleimagery-mcp: could not start.", err);
+    process.exit(1);
+  });

@@ -2,8 +2,9 @@
 
 [![npm version](https://img.shields.io/npm/v/vehicleimagery-mcp.svg)](https://www.npmjs.com/package/vehicleimagery-mcp)
 [![license](https://img.shields.io/npm/l/vehicleimagery-mcp.svg)](./LICENSE)
+[![vehicleimagery-mcp MCP server](https://glama.ai/mcp/servers/vehicleimagery/vehicleimagery-mcp/badges/score.svg)](https://glama.ai/mcp/servers/vehicleimagery/vehicleimagery-mcp)
 
-A [Model Context Protocol](https://modelcontextprotocol.io) server for the [Vehicle Imagery API](https://api.vehicleimagery.com). It lets AI assistants such as Claude browse the vehicle catalog and resolve studio quality car images as signed CDN URLs, with paint colors, camera views, shadows, transparent backgrounds and more.
+A [Model Context Protocol](https://modelcontextprotocol.io) server for the car image API by [Vehicle Imagery](https://vehicleimagery.com/). It lets AI assistants such as Claude browse the vehicle catalog and resolve studio quality car images as signed CDN URLs, with paint colors, camera views, shadows, transparent backgrounds and more.
 
 Built on the official [vehicleimagery](https://www.npmjs.com/package/vehicleimagery) SDK.
 
@@ -20,7 +21,7 @@ The assistant walks the catalog, resolves a signed image URL and can embed it di
 ## Requirements
 
 - Node.js 18 or newer
-- A Vehicle Imagery API key
+- A Vehicle Imagery API key, which you get by [contacting us](https://vehicleimagery.com/contact)
 
 ## Install
 
@@ -197,10 +198,14 @@ import { VehicleImagery } from "vehicleimagery";
 const server = createServer(new VehicleImagery({ apiKey: "your_key" }));
 ```
 
+## Listed on Glama
+
+The [Glama listing](https://glama.ai/mcp/servers/vehicleimagery/vehicleimagery-mcp) lets you browse the tools of this server, check its quality score and test it online with the [MCP Inspector](https://glama.ai/mcp/inspector) before you install it.
+
 ## Related
 
 - [vehicleimagery](https://github.com/vehicleimagery/vehicleimagery-sdk): the TypeScript and JavaScript SDK this server is built on
-- [API documentation](https://website-dta.pages.dev/documentation/)
+- [API documentation](https://vehicleimagery.com/documentation)
 - [OpenAPI spec](https://api.vehicleimagery.com/api/openapi.json)
 
 ## License
