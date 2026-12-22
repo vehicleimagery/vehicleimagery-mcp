@@ -1,4 +1,6 @@
 # Vehicle Imagery MCP Server
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-vehicleimagery-vehicleimagery-mcp-35a6bb76/badge.svg)](https://www.tensorblock.co/mcp/servers/github-vehicleimagery-vehicleimagery-mcp-35a6bb76)
+
 
 [![npm version](https://img.shields.io/npm/v/vehicleimagery-mcp.svg)](https://www.npmjs.com/package/vehicleimagery-mcp)
 [![license](https://img.shields.io/npm/l/vehicleimagery-mcp.svg)](./LICENSE)
