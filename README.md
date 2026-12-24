@@ -137,7 +137,13 @@ Add the same `mcpServers` block as above to `~/.codeium/windsurf/mcp_config.json
 
 ### Gemini CLI
 
-Add the same `mcpServers` block as above to `~/.gemini/settings.json`.
+Install it as an extension. Gemini CLI asks for your API key during the installation:
+
+```bash
+gemini extensions install https://github.com/vehicleimagery/vehicleimagery-mcp
+```
+
+Or add the same `mcpServers` block as above to `~/.gemini/settings.json`.
 
 ### Any other MCP client
 

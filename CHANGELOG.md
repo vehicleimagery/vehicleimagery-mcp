@@ -10,6 +10,7 @@ to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 - Tool annotations that mark every tool as read only.
 - `glama.json` with the maintainers.
+- `gemini-extension.json`, so Gemini CLI can install the server as an extension.
 
 ### Changed
 
