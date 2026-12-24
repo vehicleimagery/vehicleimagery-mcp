@@ -1,5 +1,10 @@
 # Vehicle Imagery MCP Server
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vehicleimagery/vehicleimagery-mcp/main/docs/banner-dark.webp">
+  <img src="https://raw.githubusercontent.com/vehicleimagery/vehicleimagery-mcp/main/docs/banner-light.webp" alt="A code change that removes &quot;I can&#39;t show it&quot; and adds the image of a Mini Cooper S" width="1000">
+</picture>
+
 [![npm version](https://img.shields.io/npm/v/vehicleimagery-mcp.svg)](https://www.npmjs.com/package/vehicleimagery-mcp)
 [![license](https://img.shields.io/npm/l/vehicleimagery-mcp.svg)](./LICENSE)
 [![vehicleimagery-mcp MCP server](https://glama.ai/mcp/servers/vehicleimagery/vehicleimagery-mcp/badges/score.svg)](https://glama.ai/mcp/servers/vehicleimagery/vehicleimagery-mcp)
@@ -211,6 +216,8 @@ The [Glama listing](https://glama.ai/mcp/servers/vehicleimagery/vehicleimagery-m
 ## Related
 
 - [vehicleimagery](https://github.com/vehicleimagery/vehicleimagery-sdk): the TypeScript and JavaScript SDK this server is built on
+- [Plugin for Claude Code](https://github.com/vehicleimagery/vehicleimagery-plugin): the same tools with a skill, installed with two commands
+- [Examples in eight languages](https://github.com/vehicleimagery/car-image-api-examples): call the API from your own code
 - [API documentation](https://vehicleimagery.com/documentation)
 - [OpenAPI spec](https://api.vehicleimagery.com/api/openapi.json)
 
